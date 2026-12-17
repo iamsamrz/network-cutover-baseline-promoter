@@ -1,0 +1,13 @@
+{
+  "reviewer": "Fictional change reviewer",
+  "baseline_sha256": "711340b7cb4fa44d27485d4a1ec844f8a101d7082c568ea16595ede74f32b7b8",
+  "differences": [
+    {
+      "file": "summary.json",
+      "kind": "changed_value",
+      "path": "/report_title",
+      "before": "Two-site cutover",
+      "after": "Two-site retry"
+    }
+  ]
+}
